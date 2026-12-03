@@ -1,0 +1,20 @@
+
+WARD: 96 forecasts, real breach within 48h in 31% of them
+  MAE (beds)                24h    48h    72h
+  agent                    4.06    5.9   7.91
+  persistence              4.92   7.61   9.77
+  seasonal naive          11.54  11.07  10.78
+  80% interval covers 80% of outcomes | Brier 0.0797 vs 0.2148 for always predicting the base rate
+  alert_p>=0.3                       {'precision': 0.771, 'recall': 0.9, 'alerts': 35}
+  alert_p>=0.5                       {'precision': 0.846, 'recall': 0.733, 'alerts': 26}
+  alert_rule_now>=90%_of_capacity    {'precision': 0.75, 'recall': 0.8, 'alerts': 32}
+
+ICU: 96 forecasts, real breach within 48h in 34% of them
+  MAE (beds)                24h    48h    72h
+  agent                    1.79   2.26   2.81
+  persistence              1.97   2.56   3.05
+  seasonal naive           3.88   3.75   3.53
+  80% interval covers 84% of outcomes | Brier 0.1126 vs 0.2256 for always predicting the base rate
+  alert_p>=0.3                       {'precision': 0.684, 'recall': 0.788, 'alerts': 38}
+  alert_p>=0.5                       {'precision': 0.833, 'recall': 0.606, 'alerts': 24}
+  alert_rule_now>=90%_of_capacity    {'precision': 0.947, 'recall': 0.545, 'alerts': 19}

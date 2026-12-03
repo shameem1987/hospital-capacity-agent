@@ -1,0 +1,10 @@
+Forecast issued at day 107, 12:00. Occupancy now: ward 90/100, ICU 8/16.
+
+WARD: P(at or over capacity within 48h) = 40%; expected hours over capacity 1.6; median in 24/48/72h: 90 / 86 / 84 (80% range at 48h: 77 to 94)
+   what actually happened: 90 / 88 / 85 (peak in 48h: 96)
+   + expedite_ready_discharges    -> P(breach) 37%
+   + widen_discharge_window       -> P(breach) 5%
+   PROPOSAL W1 [low] Discharge patients already flagged medically ready without waiting for the daytime discharge window (transport, paperwork, pharmacy). 5 patients are currently flagged ready. Reduces breach probability 40% to 37%.
+   PROPOSAL W2 [medium, approval required] Run discharge processing from 08:00 to 20:00 instead of 10:00 to 17:00. Reduces breach probability 37% to 5%.
+ICU: P(at or over capacity within 48h) = 1%; expected hours over capacity 0.1; median in 24/48/72h: 9 / 8 / 9 (80% range at 48h: 5 to 12)
+   what actually happened: 10 / 13 / 15 (peak in 48h: 14)
